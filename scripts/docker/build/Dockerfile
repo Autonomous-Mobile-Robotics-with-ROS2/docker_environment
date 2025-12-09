@@ -70,8 +70,11 @@ RUN apt update && apt install -y \
   ros-humble-desktop-full \
   ros-humble-gazebo-ros \
   ros-humble-gazebo-plugins \
+  ros-humble-navigation2 \
+  ros-humble-nav2-bringup \
   ros-humble-rqt-robot-steering \
   ros-humble-rqt-tf-tree \
+  ros-humble-slam-toolbox \
   ros-humble-turtlesim \
   ros-humble-urdf-tutorial
 
